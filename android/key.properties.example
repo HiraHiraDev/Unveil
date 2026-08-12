@@ -1,0 +1,13 @@
+# Szablon podpisu release'owego Androida.
+#
+# Skopiuj jako `key.properties` (który jest w .gitignore) i uzupełnij
+# wartościami z menedżera haseł HiraHira. Sam keystore (`.jks`) również
+# trzymamy w menedżerze haseł, nie w repozytorium.
+#
+# Dopóki nie ma prawdziwego keystore'a, build release podpisuje się kluczem
+# debug — patrz TODO w android/app/build.gradle.kts.
+
+storePassword=
+keyPassword=
+keyAlias=upload
+storeFile=

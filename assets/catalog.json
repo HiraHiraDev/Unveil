@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "schema": {
+    "weight": "1=entry, 2=mid, 3=hard",
+    "exclusionGroup": "max 1 aktywność z danej grupy w jednym challenge",
+    "suppresses": "gdy ta aktywność jest w sekwencji, wymienione id są usuwane (redundancja / zawieranie)"
+  },
+  "activities": [
+    {
+      "id": "make_bed",
+      "label": "Ścielenie łóżka",
+      "category": "movement",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "steps_10k",
+      "label": "10k kroków",
+      "category": "movement",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "walk_after_meal",
+      "label": "Spacer po posiłku",
+      "category": "movement",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "silent_walk",
+      "label": "Silent walk (spacer bez słuchawek)",
+      "category": "movement",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "deadhang",
+      "label": "Deadhang",
+      "category": "movement",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "pushups",
+      "label": "Pompki (progresja)",
+      "category": "movement",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "yoga_mobility",
+      "label": "Joga / mobilność 15 min",
+      "category": "movement",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "run_5k",
+      "label": "Bieg 5 km",
+      "category": "movement",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "cardio_12330",
+      "label": "12-3-30 / cozy cardio",
+      "category": "movement",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "two_workouts",
+      "label": "Dwa treningi dziennie (1 na zewnątrz)",
+      "category": "movement",
+      "weight": 3,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "gratitude",
+      "label": "Gratitude — 3 rzeczy",
+      "category": "mind",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "journaling",
+      "label": "Journaling",
+      "category": "mind",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "morning_sunlight",
+      "label": "Poranne słońce w oczy",
+      "category": "mind",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "meditate",
+      "label": "Medytacja 10 min",
+      "category": "mind",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "breathwork",
+      "label": "Breathwork / Wim Hof",
+      "category": "mind",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "cold_plunge",
+      "label": "Cold plunge / zimny prysznic",
+      "category": "mind",
+      "weight": 3,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "sleep_8h",
+      "label": "8h snu",
+      "category": "sleep",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_screens_bed",
+      "label": "Brak ekranów 1h przed snem",
+      "category": "sleep",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "wake_6",
+      "label": "Pobudka 6:00",
+      "category": "sleep",
+      "weight": 2,
+      "exclusionGroup": "wake",
+      "suppresses": []
+    },
+    {
+      "id": "wake_5",
+      "label": "Pobudka 5:00",
+      "category": "sleep",
+      "weight": 3,
+      "exclusionGroup": "wake",
+      "suppresses": []
+    },
+    {
+      "id": "phone_free_hour",
+      "label": "Pierwsza godzina bez telefonu",
+      "category": "digital",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_social",
+      "label": "No social media",
+      "category": "digital",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "dopamine_detox",
+      "label": "Dopamine detox (pełny)",
+      "category": "digital",
+      "weight": 3,
+      "exclusionGroup": null,
+      "suppresses": [
+        "no_social"
+      ]
+    },
+    {
+      "id": "language_15",
+      "label": "Język 15 min (Duolingo)",
+      "category": "learning",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "read_1h",
+      "label": "Czytanie 1h",
+      "category": "learning",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "skincare",
+      "label": "Skincare routine",
+      "category": "care",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "cleaning_hour",
+      "label": "Cleaning hour",
+      "category": "care",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "everything_shower",
+      "label": "Everything shower",
+      "category": "care",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": [
+        "skincare"
+      ]
+    },
+    {
+      "id": "no_spend_day",
+      "label": "No-spend day",
+      "category": "money",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_buy",
+      "label": "No buy",
+      "category": "money",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "savory_breakfast",
+      "label": "Wytrawne śniadanie",
+      "category": "food",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "veggies_first",
+      "label": "Warzywa na początek posiłku",
+      "category": "food",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_sugar",
+      "label": "No sugar",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_caffeine",
+      "label": "No caffeine",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_alcohol",
+      "label": "No alcohol / sober",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_dairy",
+      "label": "No dairy",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_gluten",
+      "label": "No gluten",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "no_ultraprocessed",
+      "label": "No ultra-processed / seed oils",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "if_16_8",
+      "label": "IF 16:8",
+      "category": "food",
+      "weight": 2,
+      "exclusionGroup": null,
+      "suppresses": []
+    },
+    {
+      "id": "paleo",
+      "label": "Paleo",
+      "category": "food",
+      "weight": 3,
+      "exclusionGroup": "diet",
+      "suppresses": [
+        "no_sugar",
+        "no_dairy",
+        "no_gluten",
+        "no_ultraprocessed"
+      ]
+    },
+    {
+      "id": "keto",
+      "label": "Keto",
+      "category": "food",
+      "weight": 3,
+      "exclusionGroup": "diet",
+      "suppresses": [
+        "no_sugar"
+      ]
+    },
+    {
+      "id": "whole30",
+      "label": "Whole30",
+      "category": "food",
+      "weight": 3,
+      "exclusionGroup": "diet",
+      "suppresses": [
+        "no_sugar",
+        "no_dairy",
+        "no_gluten",
+        "no_alcohol",
+        "no_ultraprocessed"
+      ]
+    },
+    {
+      "id": "hydration",
+      "label": "Hydration 2–3 l",
+      "category": "food",
+      "weight": 1,
+      "exclusionGroup": null,
+      "suppresses": []
+    }
+  ]
+}
